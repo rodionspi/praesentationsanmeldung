@@ -5,6 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <UserSecretsId>982f608a-55bb-4418-9288-f4aab5788a0f</UserSecretsId>
+    <DefaultItemExcludes>$(DefaultItemExcludes);praesentationsanmeldung.Tests\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
