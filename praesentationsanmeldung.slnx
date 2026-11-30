@@ -3,4 +3,5 @@
     <File Path=".gitignore" />
   </Folder>
   <Project Path="praesentationsanmeldung.csproj" />
+  <Project Path="praesentationsanmeldung.Tests/praesentationsanmeldung.Tests.csproj" />
 </Solution>
